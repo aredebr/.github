@@ -1,20 +1,11 @@
-# arede
+# a.rede · Histórico e continuidade / History and continuity
 
-Arede designs, builds, and operates software systems and digital infrastructure for organizations.
+A referência atual da engenharia da a.rede é **[github.com/arede-br](https://github.com/arede-br)**.
 
-Our work combines software engineering, automation, systems integration, infrastructure, and operational tooling to simplify processes and connect systems that need to work together.
+Esta organização preserva trabalhos anteriores e referências ainda em uso. Os projetos existentes mantêm seus endereços, históricos e condições de licença.
 
-## Products
+---
 
-**arede.me**  
-Software for organizing organizational operations, information, workflows, and systems.
+The current home of a.rede engineering is **[github.com/arede-br](https://github.com/arede-br)**.
 
-**arede.dev**  
-A governed software engineering environment for building, delivering, operating, and evolving systems.
-
-**Arede Grotesk**  
-The typeface of the Arede brand. Free and open source under the SIL Open Font License. [Download](https://github.com/aredebr/arede-grotesk)
-
-Based in Belém, Brazil.
-
-[arede.dev](https://arede.dev)
+This organization preserves earlier work and references still in use. Existing projects retain their addresses, histories and licensing terms.
